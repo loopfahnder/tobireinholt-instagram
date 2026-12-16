@@ -2,9 +2,17 @@ name: Instagram-Post veröffentlichen
 
 on:
   schedule:
-    # Mo, Mi, Fr um 17:00 UTC = 18:00 Uhr deutscher Winterzeit (19:00 im Sommer)
+    # Karussell: Mo, Mi, Fr um 17:00 UTC = 18:00 Uhr Winterzeit (19:00 im Sommer)
     - cron: "0 17 * * 1,3,5"
-  workflow_dispatch: {}
+    # Reel: Di, Do um 17:00 UTC
+    - cron: "0 17 * * 2,4"
+  workflow_dispatch:
+    inputs:
+      art:
+        description: "Was veröffentlichen?"
+        type: choice
+        options: [karussell, reel]
+        default: karussell
 
 permissions:
   contents: write
@@ -18,14 +26,21 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Nächsten Post veröffentlichen
+      - name: Art bestimmen
+        id: art
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then echo "art=${{ inputs.art }}" >> $GITHUB_OUTPUT
+          elif [ "${{ github.event.schedule }}" = "0 17 * * 2,4" ]; then echo "art=reel" >> $GITHUB_OUTPUT
+          else echo "art=karussell" >> $GITHUB_OUTPUT; fi
+      - name: Veröffentlichen
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
-        run: python3 tools/post.py
+        run: |
+          if [ "${{ steps.art.outputs.art }}" = "reel" ]; then python3 tools/post.py --reel; else python3 tools/post.py; fi
       - name: Veröffentlichung vermerken
         run: |
           git config user.name "tobireinholt-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add state/published.txt
-          git diff --cached --quiet || (git commit -m "Veröffentlicht: $(tail -n1 state/published.txt)" && git push)
+          git add state/
+          git diff --cached --quiet || (git commit -m "Veröffentlicht (${{ steps.art.outputs.art }})" && git push)

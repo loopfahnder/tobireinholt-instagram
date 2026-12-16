@@ -1,0 +1,308 @@
+{
+  "reels": [
+    {
+      "id": "r01_90_sekunden",
+      "caption": "Deine Panikwelle ist biochemisch nach etwa 90 Sekunden vorbei. Was sie länger macht, sind die Gedanken, mit denen du sie fütterst. Speicher dir das für den Ernstfall. 💾\n\n#panikattacken #angststörung #angst #mentalegesundheit #selbsthilfe #stärkeralsdieangst #reels",
+      "szenen": [
+        {
+          "typ": "hook",
+          "dauer": 2.8,
+          "kicker": "Wusstest du das?",
+          "headline": "Eine Panikwelle dauert nur *90 Sekunden.*"
+        },
+        {
+          "typ": "aussage",
+          "dauer": 3.0,
+          "zeilen": [
+            "Was sie länger macht,",
+            "sind nicht deine Nerven.",
+            "*Deine Gedanken.*"
+          ]
+        },
+        {
+          "typ": "liste",
+          "dauer": 4.6,
+          "ring": 90,
+          "headline": "So kommst du *durch:*",
+          "punkte": [
+            "*Erkennen:* „Das ist Adrenalin.“",
+            "*Nicht* dagegen kämpfen.",
+            "*Beobachten* statt flüchten.",
+            "*Warten.* Sie geht vorbei."
+          ]
+        },
+        {
+          "typ": "outro",
+          "dauer": 3.4,
+          "headline": "Dein Notfall-Plan für die *Hosentasche.*",
+          "cta": "Kostenlose SOS-Karte · Link in Bio"
+        }
+      ]
+    },
+    {
+      "id": "r02_google_aus",
+      "caption": "Ich war jahrelang Weltmeister im Symptome-Googeln. Beruhigt hat mich das kein einziges Mal.\n\n#panikattacken #angststörung #angst #mentalegesundheit #selbsthilfe #stärkeralsdieangst #reels",
+      "szenen": [
+        {
+          "typ": "hook",
+          "dauer": 2.6,
+          "kicker": "Schritt 3 von 9",
+          "headline": "Google bleibt *aus.*"
+        },
+        {
+          "typ": "aussage",
+          "dauer": 3.2,
+          "zeilen": [
+            "„Herzrasen nachts Ursache“",
+            "„Schwindel plötzlich gefährlich“",
+            "*Kennst du das?*"
+          ]
+        },
+        {
+          "typ": "liste",
+          "dauer": 4.4,
+          "headline": "Was dann *passiert:*",
+          "punkte": [
+            "Du findest die *schlimmste* Erklärung.",
+            "Die Angst wird *größer.*",
+            "Du suchst *weiter.*"
+          ]
+        },
+        {
+          "typ": "aussage",
+          "dauer": 3.4,
+          "zeilen": [
+            "Neue Beschwerden einmal",
+            "ärztlich abklären lassen.",
+            "*Dann: Tab zu.*"
+          ]
+        },
+        {
+          "typ": "outro",
+          "dauer": 3.4,
+          "headline": "Dein Notfall-Plan für die *Hosentasche.*",
+          "cta": "Kostenlose SOS-Karte · Link in Bio"
+        }
+      ]
+    },
+    {
+      "id": "r03_kein_herzinfarkt",
+      "caption": "Herzrasen, Schwindel, Kribbeln – dein Körper ist nicht kaputt. Er reagiert auf einen Fehlalarm.\n\n#panikattacken #angststörung #angst #mentalegesundheit #selbsthilfe #stärkeralsdieangst #reels",
+      "szenen": [
+        {
+          "typ": "hook",
+          "dauer": 2.8,
+          "headline": "Dein Körper ist nicht *kaputt.*"
+        },
+        {
+          "typ": "liste",
+          "dauer": 4.8,
+          "headline": "Das macht *Adrenalin:*",
+          "punkte": [
+            "*Herzrasen:* Blut für die Muskeln.",
+            "*Schnelles Atmen:* mehr Sauerstoff.",
+            "*Schwindel:* Blut wird umverteilt.",
+            "*Kribbeln:* Nerven auf Hochspannung."
+          ]
+        },
+        {
+          "typ": "aussage",
+          "dauer": 3.2,
+          "zeilen": [
+            "Dein Gehirn meldet einen Säbelzahntiger.",
+            "Du stehst an der Supermarktkasse.",
+            "*Fehlalarm.*"
+          ]
+        },
+        {
+          "typ": "outro",
+          "dauer": 3.4,
+          "headline": "Dein Notfall-Plan für die *Hosentasche.*",
+          "cta": "Kostenlose SOS-Karte · Link in Bio"
+        }
+      ]
+    },
+    {
+      "id": "r04_bestaetigung",
+      "caption": "Jede Beruhigung von außen hält nur kurz. Schritt 1 war für mich einer der schwersten.\n\n#panikattacken #angststörung #angst #mentalegesundheit #selbsthilfe #stärkeralsdieangst #reels",
+      "szenen": [
+        {
+          "typ": "hook",
+          "dauer": 2.8,
+          "kicker": "Schritt 1 von 9",
+          "headline": "Hör auf, nach *Bestätigung* zu fragen."
+        },
+        {
+          "typ": "aussage",
+          "dauer": 3.2,
+          "zeilen": [
+            "„Bin ich blass?“",
+            "„Schlägt mein Herz normal?“",
+            "*Eine Stunde später: wieder.*"
+          ]
+        },
+        {
+          "typ": "aussage",
+          "dauer": 3.4,
+          "zeilen": [
+            "Probier es heute:",
+            "Wenn der Drang kommt –",
+            "*warte zehn Minuten.*"
+          ]
+        },
+        {
+          "typ": "outro",
+          "dauer": 3.4,
+          "headline": "Dein Notfall-Plan für die *Hosentasche.*",
+          "cta": "Kostenlose SOS-Karte · Link in Bio"
+        }
+      ]
+    },
+    {
+      "id": "r05_4_7_8",
+      "caption": "Eine Atemübung für akute Momente. Probier sie direkt mit, während du das Reel schaust.\n\n#panikattacken #angststörung #angst #mentalegesundheit #selbsthilfe #stärkeralsdieangst #reels",
+      "szenen": [
+        {
+          "typ": "hook",
+          "dauer": 2.6,
+          "headline": "Atme die Welle *aus.*"
+        },
+        {
+          "typ": "liste",
+          "dauer": 5.2,
+          "headline": "Die *4-7-8*-Atmung:",
+          "punkte": [
+            "*4 Sekunden* einatmen.",
+            "*7 Sekunden* halten.",
+            "*8 Sekunden* ausatmen – „pffff“.",
+            "*4 Mal* wiederholen."
+          ]
+        },
+        {
+          "typ": "aussage",
+          "dauer": 3.0,
+          "zeilen": [
+            "Langes Ausatmen sagt",
+            "deinem Körper:",
+            "*keine Gefahr.*"
+          ]
+        },
+        {
+          "typ": "outro",
+          "dauer": 3.4,
+          "headline": "Dein Notfall-Plan für die *Hosentasche.*",
+          "cta": "Kostenlose SOS-Karte · Link in Bio"
+        }
+      ]
+    },
+    {
+      "id": "r06_kino",
+      "caption": "Ich war überzeugt, im Kino zu sterben. Ich bin bis zum Abspann geblieben.\n\n#panikattacken #angststörung #angst #mentalegesundheit #selbsthilfe #stärkeralsdieangst #reels",
+      "szenen": [
+        {
+          "typ": "hook",
+          "dauer": 2.8,
+          "kicker": "Schritt 9 von 9",
+          "headline": "Ich dachte, ich *sterbe* im Kino."
+        },
+        {
+          "typ": "aussage",
+          "dauer": 3.4,
+          "zeilen": [
+            "Ich saß zitternd im Sessel.",
+            "Alles in mir wollte raus.",
+            "*Ich bin geblieben.*"
+          ]
+        },
+        {
+          "typ": "aussage",
+          "dauer": 3.4,
+          "zeilen": [
+            "Bis zum Abspann.",
+            "Und es ist nichts passiert.",
+            "*Genau das lernt dein Gehirn.*"
+          ]
+        },
+        {
+          "typ": "outro",
+          "dauer": 3.4,
+          "headline": "Dein Notfall-Plan für die *Hosentasche.*",
+          "cta": "Kostenlose SOS-Karte · Link in Bio"
+        }
+      ]
+    },
+    {
+      "id": "r07_angst_oder_panik",
+      "caption": "Angst und Panik fühlen sich unterschiedlich an. Der Unterschied hilft dir, dich selbst besser zu verstehen.\n\n#panikattacken #angststörung #angst #mentalegesundheit #selbsthilfe #stärkeralsdieangst #reels",
+      "szenen": [
+        {
+          "typ": "hook",
+          "dauer": 2.4,
+          "headline": "Angst oder *Panik?*"
+        },
+        {
+          "typ": "liste",
+          "dauer": 4.0,
+          "headline": "*Angst:*",
+          "punkte": [
+            "baut sich *langsam* auf,",
+            "hängt an einer *Sorge,*",
+            "kann *lange* bleiben."
+          ]
+        },
+        {
+          "typ": "liste",
+          "dauer": 4.0,
+          "headline": "*Panik:*",
+          "punkte": [
+            "kommt *plötzlich,*",
+            "Höhepunkt nach *Minuten,*",
+            "ebbt wieder *ab.*"
+          ]
+        },
+        {
+          "typ": "outro",
+          "dauer": 3.4,
+          "headline": "Dein Notfall-Plan für die *Hosentasche.*",
+          "cta": "Kostenlose SOS-Karte · Link in Bio"
+        }
+      ]
+    },
+    {
+      "id": "r08_kamikaze",
+      "caption": "Immer jemanden in der Nähe haben, falls ich umkippe – das war meine unsichtbare Leine.\n\n#panikattacken #angststörung #angst #mentalegesundheit #selbsthilfe #stärkeralsdieangst #reels",
+      "szenen": [
+        {
+          "typ": "hook",
+          "dauer": 2.8,
+          "kicker": "Schritt 6 von 9",
+          "headline": "Meine *unsichtbare* Leine."
+        },
+        {
+          "typ": "aussage",
+          "dauer": 3.2,
+          "zeilen": [
+            "Nie weit weg von Menschen.",
+            "Falls ich umkippe.",
+            "*Sicher – aber gefangen.*"
+          ]
+        },
+        {
+          "typ": "aussage",
+          "dauer": 3.4,
+          "zeilen": [
+            "Dann bin ich allein losgegangen.",
+            "Mit Herzklopfen.",
+            "*Und es ist nichts passiert.*"
+          ]
+        },
+        {
+          "typ": "outro",
+          "dauer": 3.4,
+          "headline": "Dein Notfall-Plan für die *Hosentasche.*",
+          "cta": "Kostenlose SOS-Karte · Link in Bio"
+        }
+      ]
+    }
+  ]
+}

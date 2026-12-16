@@ -36,8 +36,47 @@ def wait_ready(cid):
         time.sleep(5)
     sys.exit(f"Container {cid} nicht rechtzeitig fertig")
 
+def upload_reel(ig, video, caption):
+    """Reel per Resumable Upload direkt an Meta senden (ohne öffentliche URL)."""
+    c = call("POST", f"{ig}/media", media_type="REELS", upload_type="resumable", caption=caption, share_to_feed="true")
+    data = video.read_bytes()
+    req = urllib.request.Request(c["uri"], data=data, method="POST", headers={
+        "Authorization": f"OAuth {os.environ['IG_TOKEN']}", "offset": "0", "file_size": str(len(data))})
+    try:
+        with urllib.request.urlopen(req, timeout=300) as r:
+            print("Upload:", r.read().decode()[:200])
+    except urllib.error.HTTPError as e:
+        sys.exit(f"Upload-Fehler {e.code}: {e.read().decode()[:500]}")
+    return c["id"]
+
+def main_reel(dry):
+    done = set((ROOT / "state" / "published_reels.txt").read_text().split())
+    queue = sorted(p for p in (ROOT / "reels").iterdir() if p.is_dir() and p.name not in done and (p / "reel.mp4").exists())
+    if not queue:
+        print("Keine Reels in der Warteschlange."); return
+    r = queue[0]
+    caption = (r / "caption.txt").read_text(encoding="utf-8").strip() + FOOTER
+    print(f"Nächstes Reel: {r.name}, noch {len(queue)-1} in der Warteschlange")
+    if dry:
+        print(caption); return
+    ig = os.environ["IG_USER_ID"]
+    cid = upload_reel(ig, r / "reel.mp4", caption)
+    for _ in range(60):
+        st = call("GET", cid, fields="status_code").get("status_code")
+        if st == "FINISHED": break
+        if st in ("ERROR", "EXPIRED"): sys.exit(f"Reel-Verarbeitung fehlgeschlagen: {st}")
+        time.sleep(10)
+    else:
+        sys.exit("Reel nicht rechtzeitig verarbeitet")
+    mid = call("POST", f"{ig}/media_publish", creation_id=cid)["id"]
+    with open(ROOT / "state" / "published_reels.txt", "a") as f:
+        f.write(r.name + "\n")
+    print(f"Veröffentlicht: {r.name} → Media-ID {mid}")
+
 def main():
     dry = "--dry-run" in sys.argv
+    if "--reel" in sys.argv:
+        return main_reel(dry)
     done = set((ROOT / "state" / "published.txt").read_text().split())
     queue = sorted(p for p in (ROOT / "posts").iterdir() if p.is_dir() and p.name not in done)
     if not queue:
