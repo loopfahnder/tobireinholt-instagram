@@ -8,7 +8,12 @@
           "typ": "hook",
           "dauer": 2.8,
           "kicker": "Wusstest du das?",
-          "headline": "Eine Panikwelle dauert nur *90 Sekunden.*"
+          "headline": "Eine Panikwelle dauert nur *90 Sekunden.*",
+          "bild": "reel_bilder/r01_90_sekunden.jpg",
+          "akzent": "#ffb98a",
+          "grund": "#1a1210",
+          "bild_hoehe": 1230,
+          "bild_x": "38%"
         },
         {
           "typ": "aussage",
@@ -47,7 +52,12 @@
           "typ": "hook",
           "dauer": 2.6,
           "kicker": "Schritt 3 von 9",
-          "headline": "Google bleibt *aus.*"
+          "headline": "Google bleibt *aus.*",
+          "bild": "reel_bilder/r02_google_aus.jpg",
+          "akzent": "#ffc27a",
+          "grund": "#0e0b09",
+          "bild_hoehe": 1920,
+          "bild_x": "center"
         },
         {
           "typ": "aussage",
@@ -92,7 +102,12 @@
         {
           "typ": "hook",
           "dauer": 2.8,
-          "headline": "Dein Körper ist nicht *kaputt.*"
+          "headline": "Dein Körper ist nicht *kaputt.*",
+          "bild": "reel_bilder/r03_kein_herzinfarkt.jpg",
+          "akzent": "#ffc46b",
+          "grund": "#0c1116",
+          "bild_hoehe": 1230,
+          "bild_x": "center"
         },
         {
           "typ": "liste",
@@ -130,7 +145,12 @@
           "typ": "hook",
           "dauer": 2.8,
           "kicker": "Schritt 1 von 9",
-          "headline": "Hör auf, nach *Bestätigung* zu fragen."
+          "headline": "Hör auf, nach *Bestätigung* zu fragen.",
+          "bild": "reel_bilder/r04_bestaetigung.jpg",
+          "akzent": "#ffcf9a",
+          "grund": "#15110d",
+          "bild_hoehe": 1920,
+          "bild_x": "center"
         },
         {
           "typ": "aussage",
@@ -165,7 +185,12 @@
         {
           "typ": "hook",
           "dauer": 2.6,
-          "headline": "Atme die Welle *aus.*"
+          "headline": "Atme die Welle *aus.*",
+          "bild": "reel_bilder/r05_4_7_8.jpg",
+          "akzent": "#f4c7a1",
+          "grund": "#0b0f14",
+          "bild_hoehe": 1920,
+          "bild_x": "center"
         },
         {
           "typ": "liste",
@@ -203,7 +228,12 @@
           "typ": "hook",
           "dauer": 2.8,
           "kicker": "Schritt 9 von 9",
-          "headline": "Ich dachte, ich *sterbe* im Kino."
+          "headline": "Ich dachte, ich *sterbe* im Kino.",
+          "bild": "reel_bilder/r06_kino.jpg",
+          "akzent": "#ffb25c",
+          "grund": "#070b0b",
+          "bild_hoehe": 1920,
+          "bild_x": "center"
         },
         {
           "typ": "aussage",
@@ -238,7 +268,12 @@
         {
           "typ": "hook",
           "dauer": 2.4,
-          "headline": "Angst oder *Panik?*"
+          "headline": "Angst oder *Panik?*",
+          "bild": "reel_bilder/r07_angst_oder_panik.jpg",
+          "akzent": "#ffd59a",
+          "grund": "#0d1210",
+          "bild_hoehe": 1920,
+          "bild_x": "center"
         },
         {
           "typ": "liste",
@@ -276,7 +311,12 @@
           "typ": "hook",
           "dauer": 2.8,
           "kicker": "Schritt 6 von 9",
-          "headline": "Meine *unsichtbare* Leine."
+          "headline": "Meine *unsichtbare* Leine.",
+          "bild": "reel_bilder/r08_kamikaze.jpg",
+          "akzent": "#ffbe55",
+          "grund": "#050505",
+          "bild_hoehe": 1920,
+          "bild_x": "center"
         },
         {
           "typ": "aussage",

@@ -30,6 +30,17 @@ def scene_html(sc, i):
     if typ == "hook":
         k = f'<div class="kick w" data-at="0.05">{html.escape(sc.get("kicker",""))}</div>' if sc.get("kicker") else ""
         h, t = words(sc["headline"], 0.25, 0.16)
+        if sc.get("bild"):
+            img = ROOT / "assets" / sc["bild"]
+            b64 = base64.b64encode(img.read_bytes()).decode()
+            hh = sc.get("bild_hoehe", 1920); grund = sc.get("grund", "#0c1116"); akz = sc.get("akzent", "#ffc46b")
+            pos = sc.get("bild_x", "center")
+            k = (f'<div class="fkick w" data-at="0.05" style="color:{akz}"><i style="background:{akz}"></i>{html.escape(sc["kicker"])}</div>'
+                 if sc.get("kicker") else "")
+            return (f'<section class="sc teal foto" data-start="{i}" data-d="{d}" style="background:{grund};--akz:{akz}">'
+                    f'<div class="fbg kb" style="height:{hh}px;background-image:url(data:image/jpeg;base64,{b64});background-position:{pos} 0"></div>'
+                    f'<div class="ffade" style="background:linear-gradient(180deg,rgba(0,0,0,.45) 0,rgba(0,0,0,0) 300px,rgba(0,0,0,0) 760px,{grund}cc 1120px,{grund} 1330px)"></div>'
+                    f'<div class="fgrain"></div><div class="ftxt">{k}<h1 class="fh">{h}</h1></div></section>')
         return f'<section class="sc teal" data-start="{i}" data-d="{d}"><div class="box">{k}<h1>{h}</h1></div></section>'
     if typ == "aussage":
         lines, t = [], 0.2
@@ -94,6 +105,14 @@ li.w{display:block}
 .badge{width:84px;height:84px;border-radius:50%;background:#2f8f93;color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;font-family:'Cardo';line-height:.85;font-size:22px}
 .badge small{font-size:10px}
 .brand span{font-size:34px;font-weight:600}
+.foto .fbg{position:absolute;left:0;top:0;width:1080px;background-size:cover;background-repeat:no-repeat;transform-origin:50% 40%}
+.foto .ffade{position:absolute;inset:0}
+.foto .fgrain{position:absolute;inset:0;opacity:.10;mix-blend-mode:overlay;background:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='300' height='300'><filter id='n'><feTurbulence baseFrequency='.9' numOctaves='2'/></filter><rect width='300' height='300' filter='url(%23n)'/></svg>")}
+.ftxt{position:absolute;z-index:2;left:96px;right:150px;bottom:430px}
+.fkick{display:flex;align-items:center;gap:22px;font-size:30px;font-weight:800;letter-spacing:8px;text-transform:uppercase;margin-bottom:30px}
+.fkick i{display:block;width:64px;height:4px}
+h1.fh{font-size:126px;line-height:1.08;text-shadow:0 4px 30px rgba(0,0,0,.35)}
+.foto .acc{color:var(--akz)}
 .prog{position:absolute;z-index:5;left:96px;right:150px;bottom:360px;height:6px;background:rgba(0,0,0,.08);border-radius:3px}
 .prog i{display:block;height:100%;background:#2f8f93;border-radius:3px}
 """
@@ -112,6 +131,7 @@ window.R=function(t){
     const outp=i==S.length-1?0:cl((lt-(s.d-0.3))/0.3), inp=i==0?1:cl(lt/0.3);
     s.style.transform=`translateY(${(1-eo(inp))*120 - eo(outp)*120}px)`;
     s.style.opacity=Math.min(eo(inp),1-eo(outp));
+    const kb=s.querySelector('.kb'); if(kb) kb.style.transform=`scale(${1+0.07*cl(lt/s.d)})`;
     s.querySelectorAll('[data-at]').forEach(e=>{
       const p=cl((lt-parseFloat(e.dataset.at))/0.38);
       e.style.opacity=eo(p);
@@ -143,6 +163,8 @@ def render_one(spec, out):
     with tempfile.TemporaryDirectory() as tmp, sync_playwright() as p:
         b = p.chromium.launch(); pg = b.new_page(viewport={"width": W, "height": H})
         pg.set_content(build(spec)); pg.wait_for_timeout(300)
+        pg.evaluate("""document.querySelectorAll('h1.fh').forEach(h=>{const s=h.closest('.sc');const d=s.style.display;s.style.display='block';
+          let f=126; while(h.offsetHeight>3*f*1.1 && f>84){f-=4;h.style.fontSize=f+'px';} s.style.display=d;})""")
         for f in range(n):
             pg.evaluate(f"R({f/FPS})")
             pg.screenshot(path=f"{tmp}/{f:05d}.jpg", type="jpeg", quality=90)
