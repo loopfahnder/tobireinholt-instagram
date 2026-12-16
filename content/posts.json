@@ -1,0 +1,407 @@
+{
+  "_hinweis": "Text in *Sternchen* wird türkis hervorgehoben. Typen: foto, text, buch_rechts, buch_links. Für foto-Slides: bild = Datei in assets/.",
+  "posts": [
+    {
+      "id": "01_leben_jenseits_der_angst",
+      "caption": "Kennst du das Gefühl, dass die Angst dein Leben steuert statt du selbst? Du bist damit nicht allein – und es muss nicht so bleiben. 👉 Wisch durch.\n\nDie kostenlose SOS-Karte für den Moment, in dem die Panik kommt, findest du über den Link in meiner Bio.\n\n#panikattacken #angststörung #angstbewältigung #mentalegesundheit #selbsthilfe #stärkeralsdieangst",
+      "slides": [
+        {
+          "typ": "foto",
+          "bild": "bg_tuer.jpg",
+          "headline": "Was wäre, wenn die Angst *nicht mehr* dein Leben bestimmt?",
+          "text": "Panikattacken, ständige Sorge und die Angst vor der nächsten Welle können den Alltag lähmen.",
+          "nachsatz": "Aber deine Geschichte muss hier nicht enden."
+        },
+        {
+          "typ": "text",
+          "headline": "Bist du es leid, *in Angst zu leben?*",
+          "punkte": [
+            "Ständig Sorge vor der *nächsten Panikattacke?*",
+            "Du *meidest Situationen*, die dich nervös machen?",
+            "*Gefangen* in deinen eigenen *Gedanken?*",
+            "Du willst dich endlich wieder *sicher* fühlen?"
+          ],
+          "abschluss": "Du hast ein *Leben jenseits der Angst* verdient."
+        },
+        {
+          "typ": "buch_rechts",
+          "headline": "Du kannst *lernen*, deiner Angst *anders* zu begegnen.",
+          "text": "*Praktische Strategien*, um Panikattacken zu *verstehen.*",
+          "punkte": [
+            "Erkenne deine *Auslöser.*",
+            "Durchschaue deine *Gedankenmuster.*",
+            "Lerne wirksame *Atemtechniken.*",
+            "Vertrauen in *kleinen Schritten.*"
+          ]
+        },
+        {
+          "typ": "buch_links",
+          "headline": "*Stärker* als die Angst. Ein neuer Weg nach vorn.",
+          "text": "Das Buch *Stärker als die Angst* von *Tobias Reinholt* verbindet Wissenschaft mit eigener Erfahrung – damit du *Panikattacken verstehst* und Schritt für Schritt *mehr Freiheit* im Alltag gewinnst.",
+          "abschluss": "Denn *echte Veränderung* beginnt mit *Verstehen.*"
+        },
+        {
+          "typ": "foto",
+          "bild": "bg_berg.jpg",
+          "headline": "Dein Weg zu einem Leben *jenseits der Panik* beginnt hier.",
+          "text": "Du musst das nicht allein schaffen. Mach heute den ersten Schritt.",
+          "cta": "Kostenlose SOS-Karte · Link in Bio"
+        }
+      ]
+    },
+    {
+      "id": "02_90_sekunden_regel",
+      "caption": "Eine Panikwelle ist biochemisch nach etwa 90 Sekunden vorbei – wenn du sie nicht mit neuen Angstgedanken fütterst. Speicher dir diesen Post für den Ernstfall. 💾\n\nMehr Werkzeuge im Buch „Stärker als die Angst“ – Link in Bio.\n\n#panikattacken #angst #atemtechnik #selbsthilfe #stärkeralsdieangst",
+      "slides": [
+        {
+          "typ": "text",
+          "headline": "Die *90-Sekunden*-Regel.",
+          "text": "Eine Adrenalinwelle dauert biochemisch nur etwa *90 Sekunden.* Was sie länger macht, sind die *Gedanken*, mit denen wir sie füttern.",
+          "abschluss": "So unterbrichst du den Kreislauf. 👉"
+        },
+        {
+          "typ": "text",
+          "headline": "In *4 Schritten* durch die Welle.",
+          "punkte": [
+            "*Erkennen:* „Da kommt sie. Adrenalin.“",
+            "*Timer starten:* innerlich 90 Sekunden.",
+            "*Nichts tun:* nicht kämpfen, nicht flüchten.",
+            "*Beobachten:* wie ein Sportkommentator."
+          ],
+          "abschluss": "Danach sind es nur noch *Nachwehen.*"
+        },
+        {
+          "typ": "buch_links",
+          "headline": "Übung macht *ruhiger.*",
+          "text": "Beim ersten Mal klappt es selten. Aber jedes Mal, wenn du *30 Sekunden* beobachtest statt kämpfst, lernt dein Gehirn um.",
+          "abschluss": "Das ganze Programm: *Stärker als die Angst.*"
+        }
+      ]
+    },
+    {
+      "id": "03_schritt1_bestaetigung",
+      "caption": "Wie oft hast du heute schon jemanden gefragt, ob mit dir alles okay ist? Schritt 1 meines Programms war für mich einer der schwersten – und einer der wirksamsten.\n\n#panikattacken #angststörung #angstbewältigung #mentalegesundheit #selbsthilfe #stärkeralsdieangst",
+      "slides": [
+        {
+          "typ": "titel",
+          "kicker": "Schritt 1 von 9",
+          "headline": "Hör auf, ständig nach *Bestätigung* zu suchen.",
+          "text": "Warum Beruhigung von außen die Angst oft nur füttert. 👉"
+        },
+        {
+          "typ": "text",
+          "headline": "Kennst du *das?*",
+          "punkte": [
+            "Du fragst nach, ob du *blass* aussiehst.",
+            "Du lässt dir sagen, dass dein *Herz normal* schlägt.",
+            "Kurz bist du *erleichtert* …",
+            "… und eine Stunde später fragst du *wieder.*"
+          ],
+          "abschluss": "Jede Beruhigung von außen hält nur *kurz.*"
+        },
+        {
+          "typ": "text",
+          "headline": "Warum das die *Angst stärkt.*",
+          "text": "Jede Frage sagt deinem Gehirn: *Da ist eine Gefahr, die ich prüfen muss.* So wird aus Unsicherheit eine *Gewohnheit.*",
+          "abschluss": "Ich habe früher meine Großeltern bei *jedem Ziehen in der Brust* gefragt. Geholfen hat es nie lange."
+        },
+        {
+          "typ": "buch_links",
+          "headline": "Probier es *heute.*",
+          "text": "Wenn der Drang kommt, nachzufragen: *Warte zehn Minuten.* Beobachte, was passiert. Meist wird das Gefühl von allein *leiser.*",
+          "abschluss": "Alle 9 Schritte findest du in *Stärker als die Angst.*"
+        }
+      ]
+    },
+    {
+      "id": "04_schritt3_google",
+      "caption": "„Herzrasen nachts Ursache“ – kennst du diese Suchanfragen? Ich war jahrelang Weltmeister im Googeln. Schritt 3 hat das beendet.\n\n#panikattacken #angststörung #angstbewältigung #mentalegesundheit #selbsthilfe #stärkeralsdieangst",
+      "slides": [
+        {
+          "typ": "titel",
+          "kicker": "Schritt 3 von 9",
+          "headline": "Google bleibt *aus.*",
+          "text": "Warum die Suche nach Symptomen dich nie beruhigt. 👉"
+        },
+        {
+          "typ": "text",
+          "headline": "Die *Google-Falle.*",
+          "punkte": [
+            "Du spürst ein *Symptom.*",
+            "Du suchst nach der *Ursache.*",
+            "Du findest die *schlimmste* Erklärung.",
+            "Die Angst wird *größer* als vorher."
+          ],
+          "abschluss": "Mehr Information bringt hier *keine Sicherheit.*"
+        },
+        {
+          "typ": "text",
+          "headline": "Was mir *geholfen* hat.",
+          "punkte": [
+            "Alle Gesundheits-*Lesezeichen* gelöscht.",
+            "Ein klarer Satz: *„Egal was ich fühle, Google bleibt aus.“*",
+            "Stattdessen: zurück ins *Hier und Jetzt.*"
+          ],
+          "abschluss": "Wichtig: Neue Beschwerden einmal *ärztlich abklären* lassen – dann aber nicht endlos weitersuchen."
+        }
+      ]
+    },
+    {
+      "id": "05_angst_oder_panik",
+      "caption": "Angst und Panik werden oft in einen Topf geworfen. Der Unterschied hilft dir zu verstehen, was in dir passiert.\n\n#panikattacken #angststörung #angstbewältigung #mentalegesundheit #selbsthilfe #stärkeralsdieangst",
+      "slides": [
+        {
+          "typ": "titel",
+          "headline": "Angst oder *Panik?*",
+          "text": "Zwei Begriffe, zwei verschiedene Erfahrungen. 👉"
+        },
+        {
+          "typ": "text",
+          "headline": "*Angst* …",
+          "punkte": [
+            "baut sich oft *langsam* auf,",
+            "hängt meist an einer *Sorge* oder Situation,",
+            "kann *lange* anhalten,",
+            "fühlt sich an wie *Anspannung* im Hintergrund."
+          ]
+        },
+        {
+          "typ": "text",
+          "headline": "*Panik* …",
+          "punkte": [
+            "kommt oft *plötzlich*, wie aus dem Nichts,",
+            "erreicht ihren *Höhepunkt* nach wenigen Minuten,",
+            "bringt starke *Körpersymptome* mit,",
+            "ebbt danach wieder *ab.*"
+          ],
+          "abschluss": "Beides ist *unangenehm*, aber nicht gefährlich. Und beides lässt sich *verändern.*"
+        }
+      ]
+    },
+    {
+      "id": "06_herzrasen_kein_herzinfarkt",
+      "caption": "Herzrasen, Schwindel, Kribbeln – in der Panik fühlt sich alles nach Lebensgefahr an. Dabei macht dein Körper gerade genau das, wofür er gebaut ist.\n\n#panikattacken #angststörung #angstbewältigung #mentalegesundheit #selbsthilfe #stärkeralsdieangst",
+      "slides": [
+        {
+          "typ": "titel",
+          "headline": "Dein Körper ist nicht *kaputt.*",
+          "text": "Er reagiert nur auf einen *Fehlalarm.* 👉"
+        },
+        {
+          "typ": "text",
+          "headline": "Was *Adrenalin* macht.",
+          "punkte": [
+            "*Herzrasen:* mehr Blut für die Muskeln.",
+            "*Schnelles Atmen:* mehr Sauerstoff.",
+            "*Schwindel:* das Blut wird umverteilt.",
+            "*Kribbeln:* Nerven auf Hochspannung."
+          ],
+          "abschluss": "Alles Teil einer *Flucht-Reaktion*, die dich schützen soll."
+        },
+        {
+          "typ": "text",
+          "headline": "Der *Fehlalarm.*",
+          "text": "Dein Gehirn meldet einen *Säbelzahntiger* – obwohl du nur an der *Supermarktkasse* stehst.",
+          "abschluss": "Wenn du das verstehst, verliert die Panik einen Teil ihrer *Macht.* Neue Beschwerden trotzdem immer einmal *ärztlich abklären.*"
+        }
+      ]
+    },
+    {
+      "id": "07_schritt5_nicht_darueber_reden",
+      "caption": "Reden hilft – aber nicht immer. Schritt 5 hat mich selbst überrascht.\n\n#panikattacken #angststörung #angstbewältigung #mentalegesundheit #selbsthilfe #stärkeralsdieangst",
+      "slides": [
+        {
+          "typ": "titel",
+          "kicker": "Schritt 5 von 9",
+          "headline": "Gib der Angst nicht die *Hauptrolle.*",
+          "text": "Warum ständiges Darüber-Reden sie größer macht. 👉"
+        },
+        {
+          "typ": "text",
+          "headline": "Mein *Fehler.*",
+          "text": "Bei jedem Kaffee mit Familie und Freunden war meine Angst das *Hauptthema.* Ich dachte, ich suche *Verständnis.*",
+          "abschluss": "In Wahrheit habe ich sie dadurch nur *tiefer verankert.*"
+        },
+        {
+          "typ": "text",
+          "headline": "Was ich *geändert* habe.",
+          "punkte": [
+            "Gespräche bewusst auf *andere Themen* gelenkt.",
+            "Den Drang zu reden *ausgehalten.*",
+            "Der Angst *weniger Bühne* gegeben."
+          ],
+          "abschluss": "Wichtig: Mit einer *Therapeutin* oder einer *Vertrauensperson* gezielt darüber zu sprechen, ist etwas anderes – und *wertvoll.*"
+        }
+      ]
+    },
+    {
+      "id": "08_kreislauf_der_angst",
+      "caption": "Warum kommt die Panik immer wieder? Weil sie sich in einem Kreislauf selbst antreibt. Die gute Nachricht: Jeder Kreislauf hat Stellen, an denen du ihn unterbrechen kannst.\n\n#panikattacken #angststörung #angstbewältigung #mentalegesundheit #selbsthilfe #stärkeralsdieangst",
+      "slides": [
+        {
+          "typ": "titel",
+          "headline": "Der *Kreislauf* der Angst.",
+          "text": "Und wo du ihn *durchbrechen* kannst. 👉"
+        },
+        {
+          "typ": "text",
+          "headline": "So *dreht* er sich.",
+          "punkte": [
+            "Ein *Körpergefühl* taucht auf.",
+            "Du deutest es als *Gefahr.*",
+            "Die Angst *steigt.*",
+            "Die Symptome werden *stärker* …",
+            "… und bestätigen die *Gefahr.*"
+          ]
+        },
+        {
+          "typ": "text",
+          "headline": "Hier kannst du *eingreifen.*",
+          "punkte": [
+            "Bei der *Deutung:* „Das ist Adrenalin, keine Gefahr.“",
+            "Bei der *Reaktion:* beobachten statt kämpfen.",
+            "Beim *Verhalten:* bleiben statt flüchten."
+          ],
+          "abschluss": "Jedes Mal, wenn du *eingreifst*, wird der Kreislauf *schwächer.*"
+        }
+      ]
+    },
+    {
+      "id": "09_schritt6_kamikaze",
+      "caption": "Immer jemanden in der Nähe haben, der im Notfall hilft – das fühlt sich sicher an. Für mich war es eine unsichtbare Leine.\n\n#panikattacken #angststörung #angstbewältigung #mentalegesundheit #selbsthilfe #stärkeralsdieangst",
+      "slides": [
+        {
+          "typ": "titel",
+          "kicker": "Schritt 6 von 9",
+          "headline": "Hör auf, dich auf *andere* zu verlassen.",
+          "text": "Die unsichtbare Leine der Sicherheit. 👉"
+        },
+        {
+          "typ": "text",
+          "headline": "Meine *Leine.*",
+          "text": "Ich bin nie weit von *Menschen* weggegangen – für den Fall, dass ich *umkippe.*",
+          "abschluss": "Es fühlte sich *sicher* an. Aber es hat mich *gefangen* gehalten."
+        },
+        {
+          "typ": "text",
+          "headline": "Mein *Kamikaze*-Manöver.",
+          "text": "Irgendwann bin ich *bewusst allein* losgegangen. Mit Herzklopfen. Ohne Plan B.",
+          "abschluss": "Und es ist *nichts passiert.* Genau diese Erfahrung braucht dein Gehirn – *in kleinen Schritten.*"
+        }
+      ]
+    },
+    {
+      "id": "10_schritt8_ablenkung",
+      "caption": "Was mich in den schlimmsten Phasen gerettet hat? Eine Kamera. Schritt 8 klingt simpel – und wirkt.\n\n#panikattacken #angststörung #angstbewältigung #mentalegesundheit #selbsthilfe #stärkeralsdieangst",
+      "slides": [
+        {
+          "typ": "titel",
+          "kicker": "Schritt 8 von 9",
+          "headline": "Lenk dich *bewusst* ab.",
+          "text": "Warum Fokus der Angst den Raum nimmt. 👉"
+        },
+        {
+          "typ": "text",
+          "headline": "Gib deinem Kopf eine *Aufgabe.*",
+          "text": "Sobald die Angst anklopft: Wechsle in etwas, das dich *komplett fordert.*",
+          "punkte": [
+            "Ein *Hobby*",
+            "Eine *Aufgabe* mit Konzentration",
+            "*Bewegung* oder Sport"
+          ]
+        },
+        {
+          "typ": "text",
+          "headline": "Bei mir war es die *Kamera.*",
+          "text": "Wenn ich durch die *Linse* geschaut habe, war die Angst wie *weggeblasen.*",
+          "abschluss": "Je öfter du das übst, desto *schneller* sinkt dein Angstlevel. Was ist *dein* Anker? 💬"
+        }
+      ]
+    },
+    {
+      "id": "11_schritt7_alte_geschichten",
+      "caption": "Jahrelang habe ich gesucht, wer schuld an meiner Angst ist. Geholfen hat mir das im Supermarkt nicht.\n\n#panikattacken #angststörung #angstbewältigung #mentalegesundheit #selbsthilfe #stärkeralsdieangst",
+      "slides": [
+        {
+          "typ": "titel",
+          "kicker": "Schritt 7 von 9",
+          "headline": "Lass alte *Geschichten* los.",
+          "text": "Der schwere Rucksack der Vergangenheit. 👉"
+        },
+        {
+          "typ": "text",
+          "headline": "Mein *Rucksack.*",
+          "text": "War es die *Kindheit?* Ein früherer *Chef?* Ich habe jahrelang *analysiert.*",
+          "abschluss": "Die Panik im *Supermarkt* hat das nicht interessiert."
+        },
+        {
+          "typ": "text",
+          "headline": "Was *heute* zählt.",
+          "punkte": [
+            "Alte Leidensgeschichten *nicht ständig* wiederholen.",
+            "Den Fokus aufs *Hier und Jetzt* legen.",
+            "Fragen: *Was kann ich heute tun?*"
+          ],
+          "abschluss": "Verarbeiten darf man die Vergangenheit – am besten *mit Unterstützung.* Aber sie muss nicht jeden Tag *mitlaufen.*"
+        }
+      ]
+    },
+    {
+      "id": "12_schritt9_kino",
+      "caption": "Ich war überzeugt, im Kino zu sterben. Ich saß zitternd im Sessel – und blieb bis zum Abspann.\n\n#panikattacken #angststörung #angstbewältigung #mentalegesundheit #selbsthilfe #stärkeralsdieangst",
+      "slides": [
+        {
+          "typ": "titel",
+          "kicker": "Schritt 9 von 9",
+          "headline": "Richte dein Leben nicht nach der *Angst* aus.",
+          "text": "Wie klein mein Leben geworden war. 👉"
+        },
+        {
+          "typ": "text",
+          "headline": "Mein *kleines* Leben.",
+          "punkte": [
+            "*Feiern* abgesagt.",
+            "Fahrtrouten nach *Sicherheit* gewählt.",
+            "*Hobbys* aufgegeben."
+          ],
+          "abschluss": "Die Angst hat *entschieden*, nicht ich."
+        },
+        {
+          "typ": "text",
+          "headline": "Meine *Challenges.*",
+          "text": "Ich bin ins *Kino* gegangen. Habe gezittert. Und bin *bis zum Abspann* geblieben.",
+          "abschluss": "Starte *klein.* Welche Situation holst du dir *diese Woche* zurück? 💬"
+        }
+      ]
+    },
+    {
+      "id": "13_atmung_4_7_8",
+      "caption": "Eine Atemübung, die du überall machen kannst – im Bus, im Büro, im Bett. Speicher dir diesen Post. 💾\n\nAlle 5 Schritte für den Notfall gibt es kostenlos als SOS-Karte – Link in Bio.\n\n#panikattacken #angststörung #angstbewältigung #mentalegesundheit #selbsthilfe #stärkeralsdieangst",
+      "slides": [
+        {
+          "typ": "titel",
+          "headline": "Atme die Welle *aus.*",
+          "text": "Die *4-7-8*-Atmung für akute Momente. 👉"
+        },
+        {
+          "typ": "text",
+          "headline": "So *geht's.*",
+          "punkte": [
+            "*4 Sekunden* durch die Nase einatmen.",
+            "*7 Sekunden* den Atem halten.",
+            "*8 Sekunden* langsam ausatmen – mit „pffff“.",
+            "*4 Wiederholungen.*"
+          ],
+          "abschluss": "Das lange Ausatmen signalisiert deinem Körper: *keine Gefahr.*"
+        },
+        {
+          "typ": "foto",
+          "bild": "bg_berg.jpg",
+          "headline": "Dein Notfall-Plan für die *Hosentasche.*",
+          "text": "5 Schritte für den Moment, in dem die Panik kommt.",
+          "cta": "Kostenlose SOS-Karte · Link in Bio"
+        }
+      ]
+    }
+  ]
+}
