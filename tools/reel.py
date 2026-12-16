@@ -66,9 +66,9 @@ body{width:1080px;height:1920px;overflow:hidden;background:#f3f2ef;font-family:'
 .paper::after{content:'';position:absolute;inset:0;opacity:.5;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='600' height='600'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.012' numOctaves='4' seed='7'/><feColorMatrix values='0 0 0 0 .55  0 0 0 0 .55  0 0 0 0 .55  0 0 0 .3 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");background-size:900px}
 .teal{background:linear-gradient(165deg,#3a9a9d,#226a6e)}
 .box{position:absolute;z-index:2;left:96px;right:150px;top:300px;bottom:420px;display:flex;flex-direction:column;justify-content:center}
-h1,h2,.big{font-family:'Anton';font-weight:400;text-transform:uppercase;line-height:1.02;letter-spacing:.5px}
+h1,h2,.big{font-family:'Anton';font-weight:400;text-transform:uppercase;line-height:1.1;letter-spacing:.5px}
 h1{font-size:158px;color:#fff} .teal .acc{color:#ffd9bf}
-.kick{font-size:34px;font-weight:800;letter-spacing:7px;color:#f2c6a8;text-transform:uppercase;margin-bottom:40px}
+.box > div.kick{margin:0 0 40px 0;line-height:1.2;font-size:34px;font-weight:800;letter-spacing:7px;color:#f2c6a8;text-transform:uppercase;margin-bottom:40px}
 .paper .acc{color:#2f8f93}
 .box > div{font-size:60px;line-height:1.25;color:#141414;margin:14px 0;font-weight:500}
 .box > div.big{font-size:150px;margin-top:40px;color:#141414}
@@ -146,6 +146,10 @@ def render_one(spec, out):
         for f in range(n):
             pg.evaluate(f"R({f/FPS})")
             pg.screenshot(path=f"{tmp}/{f:05d}.jpg", type="jpeg", quality=90)
+        tc = spec["szenen"][0]["dauer"] - 0.35
+        pg.evaluate(f"R({tc})")
+        pg.evaluate("document.querySelector('.prog').style.display='none'")
+        pg.screenshot(path=str(Path(out).with_name("cover.jpg")), type="jpeg", quality=92)
         b.close()
         audio = str(MUSIK) if MUSIK.exists() else None
         cmd = ["ffmpeg", "-y", "-loglevel", "error", "-framerate", str(FPS), "-i", f"{tmp}/%05d.jpg"]

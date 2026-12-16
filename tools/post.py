@@ -37,8 +37,11 @@ def wait_ready(cid):
     sys.exit(f"Container {cid} nicht rechtzeitig fertig")
 
 def upload_reel(ig, video, caption):
-    """Reel per Resumable Upload direkt an Meta senden (ohne öffentliche URL)."""
-    c = call("POST", f"{ig}/media", media_type="REELS", upload_type="resumable", caption=caption, share_to_feed="true")
+    """Reel per Resumable Upload direkt an Meta senden; Titelbild über öffentliche URL."""
+    extra = {}
+    if (video.parent / "cover.jpg").exists():
+        extra["cover_url"] = f"https://raw.githubusercontent.com/{REPO}/{BRANCH}/reels/{video.parent.name}/cover.jpg"
+    c = call("POST", f"{ig}/media", media_type="REELS", upload_type="resumable", caption=caption, share_to_feed="true", **extra)
     data = video.read_bytes()
     req = urllib.request.Request(c["uri"], data=data, method="POST", headers={
         "Authorization": f"OAuth {os.environ['IG_TOKEN']}", "offset": "0", "file_size": str(len(data))})
