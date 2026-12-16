@@ -150,7 +150,7 @@ def render_one(spec, out):
         audio = str(MUSIK) if MUSIK.exists() else None
         cmd = ["ffmpeg", "-y", "-loglevel", "error", "-framerate", str(FPS), "-i", f"{tmp}/%05d.jpg"]
         if audio:
-            cmd += ["-i", audio, "-shortest", "-c:a", "aac", "-b:a", "192k"]
+            cmd += ["-i", audio, "-t", f"{total:.2f}", "-af", f"afade=t=in:d=0.4,afade=t=out:st={max(0,total-1.5):.2f}:d=1.5,loudnorm=I=-16:TP=-1.5", "-c:a", "aac", "-b:a", "192k"]
         else:
             cmd += ["-f", "lavfi", "-i", "anullsrc=r=44100:cl=stereo", "-shortest", "-c:a", "aac"]
         cmd += ["-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-pix_fmt", "yuv420p", "-movflags", "+faststart", out]
