@@ -2,10 +2,11 @@ name: Instagram-Post veröffentlichen
 
 on:
   schedule:
-    # Karussell: Mo, Mi, Fr um 17:00 UTC = 18:00 Uhr Winterzeit (19:00 im Sommer)
-    - cron: "0 17 * * 1,3,5"
-    # Reel: Di, Do um 17:00 UTC
-    - cron: "0 17 * * 2,4"
+    # GitHub startet geplante Läufe oft 2–5 Stunden später, daher früh angesetzt.
+    # Karussell: Mo, Mi, Fr um 14:07 UTC = 15:07 Uhr Winterzeit
+    - cron: "7 14 * * 1,3,5"
+    # Reel: täglich um 15:37 UTC = 16:37 Uhr Winterzeit
+    - cron: "37 15 * * *"
   workflow_dispatch:
     inputs:
       art:
@@ -30,7 +31,7 @@ jobs:
         id: art
         run: |
           if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then echo "art=${{ inputs.art }}" >> $GITHUB_OUTPUT
-          elif [ "${{ github.event.schedule }}" = "0 17 * * 2,4" ]; then echo "art=reel" >> $GITHUB_OUTPUT
+          elif [ "${{ github.event.schedule }}" = "37 15 * * *" ]; then echo "art=reel" >> $GITHUB_OUTPUT
           else echo "art=karussell" >> $GITHUB_OUTPUT; fi
       - name: Veröffentlichen
         env:

@@ -1,6 +1,6 @@
 # Instagram-Automatik @tobireinholt
 
-Veröffentlicht Montag, Mittwoch und Freitag um 18 Uhr den nächsten Post aus `posts/`.
+Veröffentlicht Montag, Mittwoch und Freitag ein Karussell aus `posts/` und täglich ein Reel aus `reels/` (Start ca. 15–16:30 Uhr, GitHub verzögert oft um einige Stunden).
 
 - `content/posts.json` – Texte aller Posts (Text in *Sternchen* = türkis)
 - `tools/render.py` – macht daraus die Bilder in `posts/<id>/` (1080×1350, JPEG) plus `caption.txt`
