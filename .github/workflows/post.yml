@@ -27,13 +27,23 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 50
       - name: Art bestimmen
         id: art
         run: |
           if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then echo "art=${{ inputs.art }}" >> $GITHUB_OUTPUT
           elif [ "${{ github.event.schedule }}" = "37 15 * * *" ]; then echo "art=reel" >> $GITHUB_OUTPUT
           else echo "art=karussell" >> $GITHUB_OUTPUT; fi
+      - name: Heute schon gepostet?
+        id: check
+        run: |
+          heute=$(TZ=Europe/Berlin date +%F)
+          if [ "${{ github.event_name }}" = "schedule" ] && TZ=Europe/Berlin git log --since="$heute 00:00" --format=%s | grep -q "Veröffentlicht (${{ steps.art.outputs.art }})"; then
+            echo "skip=1" >> $GITHUB_OUTPUT; echo "Heute wurde schon ein Beitrag dieser Art veröffentlicht – überspringe."
+          fi
       - name: Veröffentlichen
+        if: steps.check.outputs.skip != '1'
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
