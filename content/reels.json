@@ -343,6 +343,440 @@
           "cta": "Kostenlose SOS-Karte · Link in Bio"
         }
       ]
+    },
+    {
+      "id": "r09_angst_vor_der_angst",
+      "caption": "Das Schlimmste war für mich irgendwann nicht mehr die Panik – sondern die Angst davor.\n\nStändig auf der Lauer: Kommt sie gleich? Genau dieses Lauern hält den Körper in Alarm. Je weniger du die nächste Welle fürchtest, desto weniger Futter bekommt sie.\n\nSpeicher dir das für einen Tag, an dem du wieder lauerst. Und hol dir die kostenlose SOS-Karte – Link in Bio.\n\n#panikattacken #angststörung #angst #mentalegesundheit #selbsthilfe #stärkeralsdieangst #erwartungsangst",
+      "szenen": [
+        {
+          "typ": "hook",
+          "dauer": 2.8,
+          "headline": "Angst vor der *Angst.*"
+        },
+        {
+          "typ": "aussage",
+          "dauer": 3.4,
+          "zeilen": [
+            "Ich hatte keine Panik.",
+            "Ich hatte Angst, dass sie kommt.",
+            "*Den ganzen Tag.*"
+          ]
+        },
+        {
+          "typ": "aussage",
+          "dauer": 3.6,
+          "zeilen": [
+            "Genau das hält dich im Alarm.",
+            "Lauern ist Stress.",
+            "*Lass sie kommen – sie geht auch wieder.*"
+          ]
+        },
+        {
+          "typ": "outro",
+          "dauer": 3.4,
+          "headline": "Dein Notfall-Plan für die *Hosentasche.*",
+          "cta": "Kostenlose SOS-Karte · Link in Bio"
+        }
+      ]
+    },
+    {
+      "id": "r10_supermarkt",
+      "caption": "Die Kassenschlange war jahrelang mein persönlicher Albtraum.\n\nEingeklemmt zwischen Wagen, kein schneller Weg raus – und sofort ging das Kopfkino los. Was mir geholfen hat: nicht flüchten, sondern bleiben und beobachten. Jedes Mal ein bisschen länger.\n\nKennst du das? Teil es mit jemandem, der es auch kennt. Die kostenlose SOS-Karte für solche Momente findest du über den Link in Bio.\n\n#panikattacken #angststörung #angst #mentalegesundheit #selbsthilfe #stärkeralsdieangst #alltagmitangst",
+      "szenen": [
+        {
+          "typ": "hook",
+          "dauer": 2.8,
+          "headline": "Panik an der *Kasse.*"
+        },
+        {
+          "typ": "aussage",
+          "dauer": 3.4,
+          "zeilen": [
+            "Der Wagen voll.",
+            "Hinter mir die Schlange.",
+            "*Und plötzlich kein Ausweg.*"
+          ]
+        },
+        {
+          "typ": "liste",
+          "dauer": 4.8,
+          "headline": "Was mir *half:*",
+          "punkte": [
+            "*Füße* spüren, Boden wahrnehmen.",
+            "*Langsam* ausatmen.",
+            "Die Welle *beobachten.*",
+            "*Bleiben* – bis ich dran bin."
+          ]
+        },
+        {
+          "typ": "outro",
+          "dauer": 3.4,
+          "headline": "Dein Notfall-Plan für die *Hosentasche.*",
+          "cta": "Kostenlose SOS-Karte · Link in Bio"
+        }
+      ]
+    },
+    {
+      "id": "r11_nachts_aufwachen",
+      "caption": "3 Uhr nachts, Herzrasen, hellwach – und keine Ahnung, warum.\n\nNächtliche Panikattacken haben mich besonders erschreckt, weil ich mir nicht mal einen Auslöser zurechtlegen konnte. Heute weiß ich: Auch nachts ist es dieselbe Welle. Sie steigt, sie fällt.\n\nSpeicher dir das für die nächste schlaflose Nacht. Die kostenlose SOS-Karte liegt bei mir auf dem Nachttisch – Link in Bio.\n\n#panikattacken #angststörung #angst #mentalegesundheit #selbsthilfe #stärkeralsdieangst #schlaflos",
+      "szenen": [
+        {
+          "typ": "hook",
+          "dauer": 2.8,
+          "headline": "Wach um *3 Uhr.*"
+        },
+        {
+          "typ": "aussage",
+          "dauer": 3.4,
+          "zeilen": [
+            "Herz rast.",
+            "Kein Grund in Sicht.",
+            "*Panik aus dem Schlaf.*"
+          ]
+        },
+        {
+          "typ": "aussage",
+          "dauer": 3.4,
+          "zeilen": [
+            "Licht an. Aufsetzen.",
+            "Langsam ausatmen.",
+            "*Auch diese Welle ebbt ab.*"
+          ]
+        },
+        {
+          "typ": "outro",
+          "dauer": 3.4,
+          "headline": "Dein Notfall-Plan für die *Hosentasche.*",
+          "cta": "Kostenlose SOS-Karte · Link in Bio"
+        }
+      ]
+    },
+    {
+      "id": "r12_5_4_3_2_1",
+      "caption": "Eine Übung, die dich in Sekunden zurück ins Hier und Jetzt holt.\n\nWenn die Gedanken rasen, gib deinen Sinnen eine Aufgabe: 5 Dinge sehen, 4 hören, 3 fühlen, 2 riechen, 1 schmecken. Dein Kopf kann nicht gleichzeitig zählen und Katastrophen ausmalen.\n\nSpeicher dir das Reel, damit du es im Ernstfall findest – oder hol dir die Übung auf der kostenlosen SOS-Karte. Link in Bio.\n\n#panikattacken #angststörung #angst #mentalegesundheit #selbsthilfe #stärkeralsdieangst #achtsamkeit",
+      "szenen": [
+        {
+          "typ": "hook",
+          "dauer": 2.6,
+          "headline": "Übung: *5-4-3-2-1.*"
+        },
+        {
+          "typ": "liste",
+          "dauer": 5.6,
+          "headline": "Zähl *leise mit:*",
+          "punkte": [
+            "*5* Dinge, die du siehst.",
+            "*4* Dinge, die du hörst.",
+            "*3* Dinge, die du fühlst.",
+            "*2* Dinge, die du riechst.",
+            "*1* Ding, das du schmeckst."
+          ]
+        },
+        {
+          "typ": "aussage",
+          "dauer": 3.6,
+          "zeilen": [
+            "Dein Kopf kann nicht zählen",
+            "und gleichzeitig Katastrophen malen.",
+            "*Du bist wieder hier.*"
+          ]
+        },
+        {
+          "typ": "outro",
+          "dauer": 3.4,
+          "headline": "Dein Notfall-Plan für die *Hosentasche.*",
+          "cta": "Kostenlose SOS-Karte · Link in Bio"
+        }
+      ]
+    },
+    {
+      "id": "r13_mythos_ohnmacht",
+      "caption": "„Gleich kippe ich um.“ – Dieser Gedanke kam bei mir in jeder Panikattacke.\n\nUmgekippt bin ich kein einziges Mal. Der Schwindel fühlt sich echt an, aber in der Panik arbeitet dein Kreislauf auf Hochtouren statt herunter. Wichtig: Wenn du unsicher bist, lass dich einmal ärztlich durchchecken – das schafft Ruhe.\n\nTeil das mit jemandem, der diese Angst kennt. Und hol dir die kostenlose SOS-Karte über den Link in Bio.\n\n#panikattacken #angststörung #angst #mentalegesundheit #selbsthilfe #stärkeralsdieangst #schwindel",
+      "szenen": [
+        {
+          "typ": "hook",
+          "dauer": 2.8,
+          "kicker": "Mythos",
+          "headline": "Kippe ich gleich *um?*"
+        },
+        {
+          "typ": "aussage",
+          "dauer": 3.4,
+          "zeilen": [
+            "Hunderte Male gedacht.",
+            "Kein einziges Mal passiert.",
+            "*Der Schwindel lügt.*"
+          ]
+        },
+        {
+          "typ": "aussage",
+          "dauer": 3.4,
+          "zeilen": [
+            "Dein Kreislauf läuft auf Hochtouren.",
+            "Nicht auf Sparflamme.",
+            "*Du bleibst stehen.*"
+          ]
+        },
+        {
+          "typ": "outro",
+          "dauer": 3.4,
+          "headline": "Dein Notfall-Plan für die *Hosentasche.*",
+          "cta": "Kostenlose SOS-Karte · Link in Bio"
+        }
+      ]
+    },
+    {
+      "id": "r14_vermeidung",
+      "caption": "Erst war es nur das Kino. Dann der Supermarkt. Dann die Autobahn.\n\nVermeidung fühlt sich im Moment wie Erleichterung an. Aber jeder Ort, den du meidest, macht deine Welt ein Stück kleiner – und die Angst ein Stück größer. Der Weg zurück geht in kleinen Schritten.\n\nSpeicher dir das als Erinnerung und teile es, wenn es jemand hören sollte. Die kostenlose SOS-Karte begleitet dich dabei – Link in Bio.\n\n#panikattacken #angststörung #angst #mentalegesundheit #selbsthilfe #stärkeralsdieangst #mutmachen",
+      "szenen": [
+        {
+          "typ": "hook",
+          "dauer": 2.8,
+          "headline": "Meine Welt wurde *kleiner.*"
+        },
+        {
+          "typ": "liste",
+          "dauer": 4.6,
+          "headline": "Was ich *mied:*",
+          "punkte": [
+            "Erst das *Kino.*",
+            "Dann den *Supermarkt.*",
+            "Dann die *Autobahn.*",
+            "Am Ende fast *alles.*"
+          ]
+        },
+        {
+          "typ": "aussage",
+          "dauer": 3.6,
+          "zeilen": [
+            "Jedes Vermeiden fühlt sich gut an.",
+            "Für fünf Minuten.",
+            "*Zurück geht's in kleinen Schritten.*"
+          ]
+        },
+        {
+          "typ": "outro",
+          "dauer": 3.4,
+          "headline": "Dein Notfall-Plan für die *Hosentasche.*",
+          "cta": "Kostenlose SOS-Karte · Link in Bio"
+        }
+      ]
+    },
+    {
+      "id": "r15_was_waere_wenn",
+      "caption": "„Was wäre, wenn …?“ – drei Worte, die meine Panik jahrelang gefüttert haben.\n\nWas wäre, wenn ich umkippe? Wenn keiner hilft? Wenn es diesmal doch das Herz ist? Mir hat geholfen, die Frage umzudrehen: Was ist gerade jetzt, in diesem Moment, wirklich los?\n\nWelche Was-wäre-wenn-Frage kennst du am besten? Schreib's gern in die Kommentare. Die kostenlose SOS-Karte findest du über den Link in Bio.\n\n#panikattacken #angststörung #angst #mentalegesundheit #selbsthilfe #stärkeralsdieangst #gedankenkarussell",
+      "szenen": [
+        {
+          "typ": "hook",
+          "dauer": 2.8,
+          "headline": "*Was wäre,* wenn …?"
+        },
+        {
+          "typ": "aussage",
+          "dauer": 3.4,
+          "zeilen": [
+            "… ich umkippe?",
+            "… keiner hilft?",
+            "*… es diesmal echt ist?*"
+          ]
+        },
+        {
+          "typ": "aussage",
+          "dauer": 3.6,
+          "zeilen": [
+            "Dreh die Frage um:",
+            "Was ist *jetzt gerade* los?",
+            "*Meistens: nichts Gefährliches.*"
+          ]
+        },
+        {
+          "typ": "outro",
+          "dauer": 3.4,
+          "headline": "Dein Notfall-Plan für die *Hosentasche.*",
+          "cta": "Kostenlose SOS-Karte · Link in Bio"
+        }
+      ]
+    },
+    {
+      "id": "r16_schritt5_hauptrolle",
+      "caption": "Bei jedem Kaffee mit Freunden war meine Angst das Hauptthema.\n\nIch dachte, ich suche Verständnis. In Wahrheit habe ich sie damit nur tiefer verankert. Schritt 5 meines Programms: der Angst weniger Bühne geben. Gezielt mit einer Therapeutin oder Vertrauensperson zu sprechen, ist etwas anderes – und wertvoll.\n\nSpeicher dir das und hol dir die kostenlose SOS-Karte über den Link in Bio.\n\n#panikattacken #angststörung #angst #mentalegesundheit #selbsthilfe #stärkeralsdieangst #angstbewältigung",
+      "szenen": [
+        {
+          "typ": "hook",
+          "dauer": 2.8,
+          "kicker": "Schritt 5 von 9",
+          "headline": "Die Angst war mein *Hauptthema.*"
+        },
+        {
+          "typ": "aussage",
+          "dauer": 3.4,
+          "zeilen": [
+            "Bei jedem Kaffee.",
+            "Bei jedem Telefonat.",
+            "*Immer ging es um sie.*"
+          ]
+        },
+        {
+          "typ": "aussage",
+          "dauer": 3.4,
+          "zeilen": [
+            "Heute gebe ich ihr",
+            "weniger Bühne.",
+            "*Und sie wird leiser.*"
+          ]
+        },
+        {
+          "typ": "outro",
+          "dauer": 3.4,
+          "headline": "Dein Notfall-Plan für die *Hosentasche.*",
+          "cta": "Kostenlose SOS-Karte · Link in Bio"
+        }
+      ]
+    },
+    {
+      "id": "r17_schritt8_kamera",
+      "caption": "Was mich in den schlimmsten Phasen gerettet hat? Eine Kamera.\n\nWenn ich durch die Linse geschaut habe, war für die Angst schlicht kein Platz mehr. Schritt 8: Gib deinem Kopf eine Aufgabe, die ihn komplett fordert – ein Hobby, Bewegung, etwas mit voller Konzentration.\n\nWas ist dein Anker? Schreib's in die Kommentare und speicher dir das Reel. Die kostenlose SOS-Karte gibt's über den Link in Bio.\n\n#panikattacken #angststörung #angst #mentalegesundheit #selbsthilfe #stärkeralsdieangst #ablenkung",
+      "szenen": [
+        {
+          "typ": "hook",
+          "dauer": 2.8,
+          "kicker": "Schritt 8 von 9",
+          "headline": "Meine Kamera *rettete* mich."
+        },
+        {
+          "typ": "aussage",
+          "dauer": 3.4,
+          "zeilen": [
+            "Blick durch die Linse.",
+            "Licht, Schärfe, Moment.",
+            "*Kein Platz für Angst.*"
+          ]
+        },
+        {
+          "typ": "liste",
+          "dauer": 4.4,
+          "headline": "Finde *deinen* Anker:",
+          "punkte": [
+            "Ein *Hobby.*",
+            "*Bewegung.*",
+            "Etwas mit voller *Konzentration.*"
+          ]
+        },
+        {
+          "typ": "outro",
+          "dauer": 3.4,
+          "headline": "Dein Notfall-Plan für die *Hosentasche.*",
+          "cta": "Kostenlose SOS-Karte · Link in Bio"
+        }
+      ]
+    },
+    {
+      "id": "r18_schritt7_rucksack",
+      "caption": "Jahrelang habe ich gesucht, wer schuld an meiner Angst ist.\n\nWar es die Kindheit? Ein früherer Chef? Die Panik im Supermarkt hat das nicht interessiert. Schritt 7: Alte Geschichten nicht jeden Tag mitschleppen, sondern fragen, was ich heute tun kann. Verarbeiten darf man die Vergangenheit – am besten mit Unterstützung.\n\nTeil das, wenn du jemanden kennst, der einen schweren Rucksack trägt. Die kostenlose SOS-Karte findest du über den Link in Bio.\n\n#panikattacken #angststörung #angst #mentalegesundheit #selbsthilfe #stärkeralsdieangst #loslassen",
+      "szenen": [
+        {
+          "typ": "hook",
+          "dauer": 2.8,
+          "kicker": "Schritt 7 von 9",
+          "headline": "Mein schwerer *Rucksack.*"
+        },
+        {
+          "typ": "aussage",
+          "dauer": 3.4,
+          "zeilen": [
+            "Die Kindheit?",
+            "Der alte Chef?",
+            "*Ich habe jahrelang gesucht.*"
+          ]
+        },
+        {
+          "typ": "aussage",
+          "dauer": 3.4,
+          "zeilen": [
+            "Die Panik im Supermarkt",
+            "hat das nicht interessiert.",
+            "*Was kann ich heute tun?*"
+          ]
+        },
+        {
+          "typ": "outro",
+          "dauer": 3.4,
+          "headline": "Dein Notfall-Plan für die *Hosentasche.*",
+          "cta": "Kostenlose SOS-Karte · Link in Bio"
+        }
+      ]
+    },
+    {
+      "id": "r19_autobahn",
+      "caption": "Jahrelang bin ich Umwege gefahren, nur um keine Autobahn zu nehmen.\n\nKeine Ausfahrt in Sicht, kein Anhalten möglich – mein Kopf hat daraus jedes Mal eine Falle gemacht. Zurückgeholt habe ich mir die Strecke Stück für Stück: erst eine Ausfahrt, dann zwei, mit Begleitung, dann allein.\n\nWelcher Ort ist für dich gerade schwierig? Speicher dir das Reel und hol dir die kostenlose SOS-Karte – Link in Bio.\n\n#panikattacken #angststörung #angst #mentalegesundheit #selbsthilfe #stärkeralsdieangst #alltagmitangst",
+      "szenen": [
+        {
+          "typ": "hook",
+          "dauer": 2.8,
+          "headline": "Ich mied die *Autobahn.*"
+        },
+        {
+          "typ": "aussage",
+          "dauer": 3.4,
+          "zeilen": [
+            "Keine Ausfahrt in Sicht.",
+            "Kein Anhalten möglich.",
+            "*Mein Kopf sah eine Falle.*"
+          ]
+        },
+        {
+          "typ": "liste",
+          "dauer": 4.6,
+          "headline": "Stück für *Stück:*",
+          "punkte": [
+            "Erst *eine* Ausfahrt.",
+            "Dann *zwei.*",
+            "Erst mit *Begleitung.*",
+            "Dann *allein.*"
+          ]
+        },
+        {
+          "typ": "outro",
+          "dauer": 3.4,
+          "headline": "Dein Notfall-Plan für die *Hosentasche.*",
+          "cta": "Kostenlose SOS-Karte · Link in Bio"
+        }
+      ]
+    },
+    {
+      "id": "r20_rueckschlag",
+      "caption": "Wochenlang ging es gut – und dann kam sie doch wieder. Mit voller Wucht.\n\nIch dachte damals: Alles umsonst. Heute weiß ich: Ein Rückschlag löscht nicht, was du gelernt hast. Er ist Teil des Weges, kein Ende. Du fängst nicht bei null an.\n\nSpeicher dir das für den Tag, an dem du es brauchst – und teile es mit jemandem, der gerade zweifelt. Die kostenlose SOS-Karte findest du über den Link in Bio.\n\n#panikattacken #angststörung #angst #mentalegesundheit #selbsthilfe #stärkeralsdieangst #rückschlag",
+      "szenen": [
+        {
+          "typ": "hook",
+          "dauer": 2.8,
+          "headline": "Sie kam *wieder.*"
+        },
+        {
+          "typ": "aussage",
+          "dauer": 3.4,
+          "zeilen": [
+            "Wochenlang ging es gut.",
+            "Dann die nächste Welle.",
+            "*„Alles umsonst“, dachte ich.*"
+          ]
+        },
+        {
+          "typ": "aussage",
+          "dauer": 3.4,
+          "zeilen": [
+            "Ein Rückschlag löscht nichts.",
+            "Er ist Teil des Weges.",
+            "*Du fängst nicht bei null an.*"
+          ]
+        },
+        {
+          "typ": "outro",
+          "dauer": 3.4,
+          "headline": "Dein Notfall-Plan für die *Hosentasche.*",
+          "cta": "Kostenlose SOS-Karte · Link in Bio"
+        }
+      ]
     }
   ]
 }
