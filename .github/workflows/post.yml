@@ -12,7 +12,7 @@ on:
       art:
         description: "Was veröffentlichen?"
         type: choice
-        options: [karussell, reel]
+        options: [karussell, reel, pruefung]
         default: karussell
 
 permissions:
@@ -47,8 +47,13 @@ jobs:
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          GITHUB_TOKEN: ${{ github.token }}
         run: |
-          if [ "${{ steps.art.outputs.art }}" = "reel" ]; then python3 tools/post.py --reel; else python3 tools/post.py; fi
+          case "${{ steps.art.outputs.art }}" in
+            reel) python3 tools/post.py --reel ;;
+            pruefung) python3 tools/post.py --check && python3 tools/post.py --reel --check ;;
+            *) python3 tools/post.py ;;
+          esac
       - name: Veröffentlichung vermerken
         run: |
           git config user.name "tobireinholt-bot"
